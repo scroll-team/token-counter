@@ -15,9 +15,9 @@ Optional for legacy `.ppt` files:
 ## Usage
 
 ```bash
-python3 count_document_tokens.py deck.pdf slides.pptx
-python3 count_document_tokens.py legacy.ppt --json
-python3 count_document_tokens.py deck.pdf \
+python3 count.py deck.pdf slides.pptx
+python3 count.py legacy.ppt --json
+python3 count.py deck.pdf \
   --claude-model claude-sonnet-4-5 \
   --claude-api-key "$ANTHROPIC_API_KEY" \
   --gemini-model gemini-2.5-pro \
